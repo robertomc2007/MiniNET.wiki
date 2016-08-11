@@ -6,11 +6,11 @@ Haciendo uso de los recursos de comunicación disponibles se procede a intercone
 
 Se propone de manera práctica fijar conceptos tales como:
 
-Medio compartido
-Heuristico/Deterministico
-Simplex/Duplex
-Paquetes, verificación y reenvío
-Dirección y ruteo
+* Medio compartido
+* Heuristico/Deterministico
+* Simplex/Duplex
+* Paquetes, verificación y reenvío
+* Dirección y ruteo
 
 
 ***
